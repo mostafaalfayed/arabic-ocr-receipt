@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-ocr-receipt"
+version = "1.0.0"
+description = "يقرأ نص فاتورة خارج من OCR عربي ويطلّع المتجر والتاريخ والإجمالي والبنود كـ JSON"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mostafa Fayed" }]
+keywords = ["arabic", "ocr", "receipt", "invoice", "json", "فاتورة", "عربي"]
+dependencies = []
+
+[project.scripts]
+arabic-ocr-receipt = "arabic_ocr_receipt.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/mostafaalfayed/arabic-ocr-receipt"
+
+[tool.setuptools]
+packages = ["arabic_ocr_receipt"]
